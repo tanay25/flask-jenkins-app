@@ -6,7 +6,7 @@ app=Flask(__name__)
 def home():
     return "Welcome to the Flask CI/CD!"
 
-@app.route("/api/hello",methods=["POST"])
+@app.route("/api/hello",methods=["GET"])
 def hello():
     return jsonify({"message":"Hello, World!", "status":"success"})
 
