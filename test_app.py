@@ -10,4 +10,4 @@ def test_api():
     client=app.test_client()
     response=client.get("/api/hello")
     assert response.status_code == 200
-    assert response.json["Status"]=="success"
+    assert response.json["status"]=="success"
